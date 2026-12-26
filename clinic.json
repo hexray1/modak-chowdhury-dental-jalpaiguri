@@ -1,0 +1,206 @@
+{
+ "slug": "modak-chowdhury-dental-jalpaiguri",
+ "name": "Dr. P. Modak Chowdhury's Multispeciality Dental Clinic",
+ "short_name": "Modak Chowdhury Dental",
+ "brand_mark": "M",
+ "tagline": "Multispeciality Dental Clinic · Jalpaiguri",
+ "city": "Jalpaiguri",
+ "area": "Ukilpara",
+ "state": "West Bengal",
+ "pincode": "735101",
+ "address": "Near Lifeline / Loknath Medicine Shop, Ukilpara, Silpasamiti Para, Jalpaiguri, West Bengal 735101",
+ "landmark": "Near Lifeline / Loknath Medicine Shop, Ukilpara.",
+ "phone_display": "072784 44132",
+ "phone_tel": "+917278444132",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 630,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dr+P+Modak+Chowdhury+Dental+Clinic+Jalpaiguri",
+ "maps_embed": null,
+ "site_url": "https://modak-chowdhury-dental-jalpaiguri.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "10:00 AM – 8:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "11:00 AM – 3:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "11:00 AM – 1:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Fri 10 AM–8 PM · Sat 11 AM–3 PM · Sun 11 AM–1 PM",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    20
+   ]
+  ],
+  "2": [
+   [
+    10,
+    20
+   ]
+  ],
+  "3": [
+   [
+    10,
+    20
+   ]
+  ],
+  "4": [
+   [
+    10,
+    20
+   ]
+  ],
+  "5": [
+   [
+    10,
+    20
+   ]
+  ],
+  "6": [
+   [
+    11,
+    15
+   ]
+  ],
+  "0": [
+   [
+    11,
+    13
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Sayantan Choudhury",
+  "role": "Orthodontist",
+  "qualifications": "MDS (Orthodontics)",
+  "bio": [
+   "Dr. Sayantan Choudhury, MDS in Orthodontics, leads braces and smile-alignment treatment at the clinic his family founded in Ukilpara in 1984.",
+   "Working alongside Dr. P. Modak Chowdhury, he brings specialist orthodontic planning to a practice that generations of Jalpaiguri families have trusted for over four decades."
+  ],
+  "focus": [
+   "Braces & Orthodontics",
+   "Smile Design",
+   "Dental Implants",
+   "Root Canal Treatment"
+  ]
+ },
+ "languages": [
+  "Bengali",
+  "English"
+ ],
+ "services_listed": [
+  "braces-aligners",
+  "cosmetic-smile-design",
+  "root-canal",
+  "dental-implants",
+  "laser-dentistry"
+ ],
+ "facilities": [
+  "Multispeciality practice since 1984"
+ ],
+ "consult_fee": "₹400",
+ "accent": {
+  "accent": "#b91c1c",
+  "accent_d": "#991b1b",
+  "accent_soft": "#fde8e8",
+  "ink": "#2b0a0a",
+  "ink_2": "#451212",
+  "glow": "rgba(185,28,28,.22)"
+ },
+ "copy": {
+  "hero_lines": [
+   "Four decades of trusted dentistry in *Jalpaiguri*",
+   "now led by specialists"
+  ],
+  "hero_sub": "Since 1984, families in Ukilpara have come to Dr. P. Modak Chowdhury's clinic. Today, with MDS orthodontist Dr. Sayantan Choudhury, that legacy covers braces, implants, laser dentistry and smile design.",
+  "why_intro": "A legacy practice where experience and specialist training sit side by side.",
+  "why_points": [
+   [
+    "Since 1984",
+    "Over forty years at Ukilpara — patients return across generations, and bring their children with them."
+   ],
+   [
+    "MDS orthodontist",
+    "Braces and alignment are planned by a specialist orthodontist, not a generalist."
+   ],
+   [
+    "Multispeciality under one roof",
+    "Orthodontics, implants, root canals, laser treatment and smile design without running between clinics."
+   ],
+   [
+    "Hygiene patients notice",
+    "Reviews consistently praise the clinic's cleanliness and painless, careful technique."
+   ]
+  ],
+  "about_intro": "Established in November 1984, this is one of Jalpaiguri's longest-serving dental practices.",
+  "about_paras": [
+   "Dr. P. Modak Chowdhury founded the clinic in Ukilpara in 1984, when specialist dentistry was rare in North Bengal. The practice grew on word of mouth — careful work, honest advice and patients who stayed for decades.",
+   "Today the clinic is a multispeciality practice. Dr. Sayantan Choudhury, MDS in Orthodontics, leads braces and smile design, while implants, root canal treatment and laser dentistry complete a full range of modern care in the same trusted rooms near Lifeline Medicine Shop."
+  ],
+  "doctor_intro": "Two generations of dentists: the founder's experience and a specialist orthodontist's precision.",
+  "journey_intro": "Whether it is your first visit or your family's fortieth year with us, treatment starts with listening.",
+  "reviews_intro": "Rated 5.0 across 630 reviews — painless treatment and hygiene come up again and again.",
+  "location_note": "We are in Ukilpara, Silpasamiti Para, near Lifeline / Loknath Medicine Shop, Jalpaiguri 735101.",
+  "footer_about": "Dr. P. Modak Chowdhury's Multispeciality Dental Clinic — Jalpaiguri's trusted dental practice since 1984.",
+  "cta_title": "Braces, implants or a long-delayed check-up?",
+  "cta_sub": "Call 072784 44132 to book at our Ukilpara clinic. Consultation fee ₹400.",
+  "seo_title": "Dr. P. Modak Chowdhury's Dental Clinic, Jalpaiguri — Braces & Implants Since 1984 | 072784 44132",
+  "seo_desc": "Multispeciality dental clinic in Ukilpara, Jalpaiguri since 1984. MDS orthodontist, braces, implants, laser dentistry. Rated 5.0 (630 reviews). Call 072784 44132."
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "How long has the clinic been in Jalpaiguri?",
+   "The practice was established in November 1984 in Ukilpara and has served Jalpaiguri families for over forty years."
+  ],
+  [
+   "Who does braces treatment here?",
+   "Braces and orthodontic treatment are led by Dr. Sayantan Choudhury, MDS in Orthodontics."
+  ],
+  [
+   "Where is the clinic located?",
+   "Near Lifeline / Loknath Medicine Shop, Ukilpara, Silpasamiti Para, Jalpaiguri 735101."
+  ],
+  [
+   "What is the consultation fee?",
+   "The consultation fee is ₹400. Treatment estimates are explained after examination — call 072784 44132 for details."
+  ],
+  [
+   "What are your hours?",
+   "Monday to Friday 10 AM–8 PM, Saturday 11 AM–3 PM and Sunday 11 AM–1 PM."
+  ],
+  [
+   "Do you offer implants and laser treatment?",
+   "Yes, the multispeciality clinic offers dental implants and laser dentistry alongside orthodontics, root canals and smile design."
+  ]
+ ],
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-03.jpg",
+  "doctor": "real-02.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-02.jpg",
+   "real-03.jpg",
+   "real-04.jpg",
+   "real-05.jpg",
+   "10896051.jpg",
+   "305568.jpg",
+   "3762408.jpg",
+   "3845125.jpg",
+   "3845189.jpg",
+   "3845548.jpg",
+   "3845624.jpg"
+  ]
+ }
+}
